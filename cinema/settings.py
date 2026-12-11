@@ -38,7 +38,8 @@ INSTALLED_APPS = [
     'films',
     'rest_framework',
     'users',
-    'rest_framework.authtoken'
+    'rest_framework.authtoken',
+    'drf_yasg',
 ]
 
 MIDDLEWARE = [
