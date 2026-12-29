@@ -34,6 +34,7 @@ class Film(models.Model):
     def __str__(self):
         return f'{self.title} / {self.release_year}'
 
+    @property
     def director_fio(self):
         return self.director.__str__()
 
